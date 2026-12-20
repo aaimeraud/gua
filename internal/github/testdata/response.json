@@ -1,0 +1,2275 @@
+[
+  {
+    "id": "24130939599",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1172891547,
+      "name": "degoog-org/degoog",
+      "url": "https://api.github.com/repos/degoog-org/degoog"
+    },
+    "payload": { "action": "started" },
+    "public": true,
+    "created_at": "2026-12-20T06:51:41Z",
+    "org": {
+      "id": 280656364,
+      "login": "degoog-org",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/degoog-org",
+      "avatar_url": "https://avatars.githubusercontent.com/u/280656364?"
+    }
+  },
+  {
+    "id": "24105013466",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1452032226,
+      "name": "laravel/go",
+      "url": "https://api.github.com/repos/laravel/go"
+    },
+    "payload": { "action": "started" },
+    "public": true,
+    "created_at": "2026-12-19T21:45:38Z",
+    "org": {
+      "id": 958072,
+      "login": "laravel",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/laravel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/958072?"
+    }
+  },
+  {
+    "id": "24095586013",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1403794255,
+      "name": "brijr/gui",
+      "url": "https://api.github.com/repos/brijr/gui"
+    },
+    "payload": { "action": "started" },
+    "public": true,
+    "created_at": "2026-12-19T18:54:39Z"
+  },
+  {
+    "id": "24088181282",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1340508826,
+      "name": "hardbeat920/monocode",
+      "url": "https://api.github.com/repos/hardbeat920/monocode"
+    },
+    "payload": { "action": "started" },
+    "public": true,
+    "created_at": "2026-12-19T16:48:44Z"
+  },
+  {
+    "id": "24030324270",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1413495967,
+      "name": "ChiefGyk3D/Clouds-Against-Humanity",
+      "url": "https://api.github.com/repos/ChiefGyk3D/Clouds-Against-Humanity"
+    },
+    "payload": { "action": "started" },
+    "public": true,
+    "created_at": "2026-12-18T23:04:14Z"
+  },
+  {
+    "id": "29715015638",
+    "type": "DeleteEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "ref": "feat/1-create-compose",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/feat/1-create-compose",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:24:17Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "29710720349",
+    "type": "DeleteEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "ref": "creat/1-create-compose",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/creat/1-create-compose",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:24:15Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "29705422166",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "repository_id": 1472061828,
+      "push_id": 53783655602,
+      "ref": "refs/heads/feat/dockerfile-compose",
+      "head": "cd0d844212d0961e9ca04382f5f2bcb5693808e0",
+      "before": "b7a492510b2c001bcf151667ea76af36adb95142"
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:05:46Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "29697322450",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "repository_id": 1472061828,
+      "push_id": 53781072694,
+      "ref": "refs/heads/feat/dockerfile-compose",
+      "head": "b7a492510b2c001bcf151667ea76af36adb95142",
+      "before": "9f804c401a9df5cdd4cf61dff74a2e59c95c7b07"
+    },
+    "public": true,
+    "created_at": "2026-12-08T21:44:17Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "29688464978",
+    "type": "DeleteEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "ref": "feat/3-configure-2-nginx-servers",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/feat/3-configure-2-nginx-servers",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:24:18Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "29686794189",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "repository_id": 1472061828,
+      "push_id": 53784099069,
+      "ref": "refs/heads/main",
+      "head": "199389d12ed10f2250b31300de1719df3db06dd2",
+      "before": "5ea24856a9296fd2bfb32ae5a7b8be28f94cb3da"
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:28Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22884683491",
+    "type": "PullRequestReviewEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "review": {
+        "id": 6270200021,
+        "node_id": "PRR_kwDOV73hhM8AAAABdbuo1Q",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "body": null,
+        "commit_id": "a2b3396763d5a8160a867cab5daa0363eb385f31",
+        "state": "approved",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/24#pullrequestreview-6270200021",
+        "pull_request_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/24",
+        "_links": {
+          "html": {
+            "href": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/24#pullrequestreview-6270200021"
+          },
+          "pull_request": {
+            "href": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/24"
+          }
+        },
+        "submitted_at": "2026-12-09T22:13:38Z",
+        "updated_at": "2026-12-09T22:13:38Z"
+      },
+      "pull_request": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/24",
+        "id": 5743145184,
+        "number": 24,
+        "head": {
+          "ref": "Osiris-IA-patch-1",
+          "sha": "a2b3396763d5a8160a867cab5daa0363eb385f31",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "c369c6cd4de3b7f5c6b40292b62f12733e82928c",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        }
+      },
+      "action": "created"
+    },
+    "public": true,
+    "created_at": "2026-12-09T22:13:40Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22747475674",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "reopened",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/11",
+        "id": 6749131477,
+        "node_id": "I_kwDOV73hhM8AAAABkkeS1Q",
+        "number": 11,
+        "title": "Créer le .env et renseigner la connexion MySQL (DB_HOST=nom du service)",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-02T16:02:51Z",
+        "updated_at": "2026-12-08T22:46:00Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## Contexte\nÉtape 4 : Laravel lit sa configuration dans `.env`. Il faut dupliquer `.env.example` en `.env` et renseigner les champs de connexion à MySQL.\n\n## À faire\n- [ ] Copier `.env.example` en `.env`\n- [x] Remplacer `DB_CONNECTION=sqlite` par `DB_CONNECTION=mysql`\n- [x] Décommenter et renseigner les champs :\n  ```dotenv\n  DB_HOST=mysql        # nom du service, pas d'IP ni localhost\n  DB_PORT=3306\n  DB_DATABASE=laravel\n  DB_USERNAME=laravel\n  DB_PASSWORD=...\n  ```\n- [x] Adapter `APP_URL` (par ex. `http://localhost:8081` et `http://localhost:8082` si chaque site a sa valeur)\n\n## Critères d'acceptation\n- Les logs montrent que `php artisan migrate:fresh --seed` s'exécute bien sur MySQL\n- On peut se connecter avec `test@example.com` / `password`\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "reopened",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:45:57Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743987016",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/21",
+        "id": 6882023799,
+        "node_id": "PR_kwDOV73hhM8AAAABVRBY6g",
+        "number": 21,
+        "title": "Feat/3 configure 2 nginx servers",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-08T21:59:29Z",
+        "updated_at": "2026-12-08T22:24:18Z",
+        "closed_at": "2026-12-08T22:09:49Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/21",
+          "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/21",
+          "diff_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/21.diff",
+          "patch_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/21.patch",
+          "merged_at": null
+        },
+        "body": null,
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532855945",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/21#issuecomment-7532855945",
+        "issue_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/21",
+        "id": 7532855945,
+        "node_id": "IC_kwDOV73hhM8AAAABwP5CiQ",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-08T22:10:42Z",
+        "updated_at": "2026-12-08T22:10:42Z",
+        "body": "Cette PR a été fermée car c'est une duplication de https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17. ",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532855945/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:10:42Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743939727",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/20",
+        "id": 6882014117,
+        "node_id": "PR_kwDOV73hhM8AAAABVRA4sg",
+        "number": 20,
+        "title": "feat: create compose.yml with 5 services",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-08T21:58:53Z",
+        "updated_at": "2026-12-08T22:24:15Z",
+        "closed_at": "2026-12-08T22:09:48Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/20",
+          "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/20",
+          "diff_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/20.diff",
+          "patch_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/20.patch",
+          "merged_at": null
+        },
+        "body": null,
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532845045",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/20#issuecomment-7532845045",
+        "issue_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/20",
+        "id": 7532845045,
+        "node_id": "IC_kwDOV73hhM8AAAABwP4X9Q",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-08T22:10:15Z",
+        "updated_at": "2026-12-08T22:10:59Z",
+        "body": "Cette PR a été fermée car c'est une duplication de https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17. ",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532845045/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:10:15Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743894949",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "number": 21,
+      "pull_request": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/21",
+        "id": 5722101994,
+        "number": 21,
+        "head": {
+          "ref": "feat/3-configure-2-nginx-servers",
+          "sha": "9899340b57088fe51076b64c27243a26ecc87e3b",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "5ea24856a9296fd2bfb32ae5a7b8be28f94cb3da",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T21:59:29Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743894917",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "number": 20,
+      "pull_request": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/20",
+        "id": 5722093746,
+        "number": 20,
+        "head": {
+          "ref": "creat/1-create-compose",
+          "sha": "eed0dac6bf96bfa7c208553491a064d9d9e5cc85",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "5ea24856a9296fd2bfb32ae5a7b8be28f94cb3da",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T21:58:53Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743861255",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/5",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/5/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/5/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/5/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/5",
+        "id": 6610148241,
+        "node_id": "I_kwDOV73hhM8AAAABif7bkQ",
+        "number": 5,
+        "title": "Topologie réseau : communication par nom de service et exposition minimale",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880106,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOn6g",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/documentation",
+            "name": "documentation",
+            "color": "0075ca",
+            "default": true,
+            "description": "Improvements or additions to documentation",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-11-25T17:36:25Z",
+        "updated_at": "2026-12-08T22:09:30Z",
+        "closed_at": "2026-12-08T22:09:30Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## Contexte\nL'énoncé demande de réfléchir à la topologie : quels services doivent se parler et lesquels doivent être exposés à l'extérieur.\n\n## À faire\n- [x] Créer des réseaux séparés, par exemple :\n  - `front` (ou un réseau par site) pour `nginxN` ↔ `phpN`\n  - `back` pour `php1`/`php2` ↔ `mysql`\n- [x] Vérifier que Nginx ne peut pas joindre MySQL\n- [x] Vérifier que seuls `nginx1` et `nginx2` ont des `ports:` publiés\n- [x] Vérifier qu'aucune adresse IP n'apparaît dans les fichiers de configuration\n- [ ] #22\n\n## Critères d'acceptation\n- `docker compose ps` montre que seuls les deux Nginx ont des ports publiés\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/5/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/5/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:30Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743860317",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/6",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/6/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/6/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/6/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/6",
+        "id": 6610182299,
+        "node_id": "I_kwDOV73hhM8AAAABif9gmw",
+        "number": 6,
+        "title": "Écrire le Dockerfile de l'image PHP-FPM (Composer, Node, www.conf)",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "closed",
+        "locked": false,
+        "assignees": [
+          {
+            "login": "aaimeraud",
+            "id": 123872812,
+            "node_id": "U_kgDOB2ImLA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/aaimeraud",
+            "html_url": "https://github.com/aaimeraud",
+            "followers_url": "https://api.github.com/users/aaimeraud/followers",
+            "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+            "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+            "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+            "repos_url": "https://api.github.com/users/aaimeraud/repos",
+            "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-11-25T17:38:26Z",
+        "updated_at": "2026-12-08T22:09:29Z",
+        "closed_at": "2026-12-08T22:09:29Z",
+        "assignee": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## Contexte\nL'image PHP n'est pas une image toute faite du Hub, c'est nous qui écrivons le `Dockerfile`. Elle sert pour `php1` et `php2`.\n\n## À faire\n- [x] Choisir le `FROM` (libre, par ex. `php:8.3-fpm`) et **justifier ce choix**\n- [x] Installer les extensions `pdo_mysql`, `mbstring`, `xml`, `bcmath`, `zip`, `intl` (avec leurs dépendances système)\n- [x] Installer **Composer**, par ex. `COPY --from=composer:2`\n- [x] Installer **Node.js 20 ou plus et npm**\n- [x] Copier le fichier fourni `conf/php-fpm/www.conf` dans l'image\n- [x] Définir le `WORKDIR` de l'application\n- [x] Utiliser cette image pour `php1` et `php2` dans `compose.yml`\n\n## Critères d'acceptation\n- `docker build` réussit\n- `php -m` affiche toutes les extensions\n- `composer --version`, `node --version` et `npm --version` fonctionnent dans le conteneur\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/6/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/6/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:30Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743859526",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/11",
+        "id": 6749131477,
+        "node_id": "I_kwDOV73hhM8AAAABkkeS1Q",
+        "number": 11,
+        "title": "Créer le .env et renseigner la connexion MySQL (DB_HOST=nom du service)",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-02T16:02:51Z",
+        "updated_at": "2026-12-08T22:46:00Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## Contexte\nÉtape 4 : Laravel lit sa configuration dans `.env`. Il faut dupliquer `.env.example` en `.env` et renseigner les champs de connexion à MySQL.\n\n## À faire\n- [ ] Copier `.env.example` en `.env`\n- [x] Remplacer `DB_CONNECTION=sqlite` par `DB_CONNECTION=mysql`\n- [x] Décommenter et renseigner les champs :\n  ```dotenv\n  DB_HOST=mysql        # nom du service, pas d'IP ni localhost\n  DB_PORT=3306\n  DB_DATABASE=laravel\n  DB_USERNAME=laravel\n  DB_PASSWORD=...\n  ```\n- [x] Adapter `APP_URL` (par ex. `http://localhost:8081` et `http://localhost:8082` si chaque site a sa valeur)\n\n## Critères d'acceptation\n- Les logs montrent que `php artisan migrate:fresh --seed` s'exécute bien sur MySQL\n- On peut se connecter avec `test@example.com` / `password`\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/11/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "reopened",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:29Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743858528",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/14",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/14/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/14/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/14/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/14",
+        "id": 6749390963,
+        "node_id": "I_kwDOV73hhM8AAAABkkuIcw",
+        "number": 14,
+        "title": "Injecter « Serveur 1 » / « Serveur 2 » via la configuration Docker",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-02T16:15:27Z",
+        "updated_at": "2026-12-08T22:09:28Z",
+        "closed_at": "2026-12-08T22:09:28Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## Contexte\nÉtape 5 : la page d'accueil doit afficher « Serveur 1 » sur le premier Nginx et « Serveur 2 » sur le second. La différence doit venir de **la configuration Docker**, pas de deux copies du code.\n\n## À faire\n- [x] Choisir la source de la valeur, et justifier ce choix :\n- Soit une variable d'environnement par service PHP dans compose.yml (php1 : SERVER_LABEL=Serveur 1, php2 :  SERVER_LABEL=Serveur 2)\n- Soit un fastcgi_param SERVER_LABEL \"Serveur N\"; dans la configuration de chaque Nginx\n- [x] **Ne pas** mettre cette variable dans le `.env` partagé, ou savoir que la valeur de Compose l'emporte\n- [x] Vérifier que la valeur arrive bien jusqu'à PHP : `docker compose exec php1 printenv SERVER_LABEL`\n- [ ] Implémenter l'affichage du texte « Serveur 1 » et « Serveur 2 » dans le code Laravel\n\n## Critères d'acceptation\n- Une seule copie du code Laravel dans le dépôt\n- La différence entre les deux sites tient en quelques lignes de `compose.yml` ou de la configuration Nginx\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/14/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/14/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:29Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743857777",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 17,
+      "pull_request": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/17",
+        "id": 5612033665,
+        "number": 17,
+        "head": {
+          "ref": "feat/dockerfile-compose",
+          "sha": "cd0d844212d0961e9ca04382f5f2bcb5693808e0",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "5ea24856a9296fd2bfb32ae5a7b8be28f94cb3da",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:26Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743857639",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/1",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/1/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/1/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/1/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/1",
+        "id": 6610002076,
+        "node_id": "I_kwDOV73hhM8AAAABifygnA",
+        "number": 1,
+        "title": "Créer compose.yml avec les 5 services",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "closed",
+        "locked": false,
+        "assignees": [
+          {
+            "login": "aaimeraud",
+            "id": 123872812,
+            "node_id": "U_kgDOB2ImLA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/aaimeraud",
+            "html_url": "https://github.com/aaimeraud",
+            "followers_url": "https://api.github.com/users/aaimeraud/followers",
+            "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+            "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+            "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+            "repos_url": "https://api.github.com/users/aaimeraud/repos",
+            "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          {
+            "login": "Osiris-IA",
+            "id": 189561238,
+            "node_id": "U_kgDOC0x5lg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Osiris-IA",
+            "html_url": "https://github.com/Osiris-IA",
+            "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+            "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+            "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+            "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+            "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-11-25T17:27:59Z",
+        "updated_at": "2026-12-08T22:09:28Z",
+        "closed_at": "2026-12-08T22:09:28Z",
+        "assignee": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## Contexte \nLa stack doit faire tourner deux fois le même site Laravel (https://github.com/MagnusDot/FINAL-DOCKER-TP). Les deux sites passent chacun par leur propre Nginx et partagent une seule base MySQL.\n\n## À faire\n- [x] Récupérer le code Laravel fourni dans le dépôt\n- [x] Créer `compose.yml` avec les 5 services : `nginx1`, `nginx2`, `php1`, `php2`, `mysql`\n- [x] Vérifier que `docker compose config` passe sans erreur\n\n## Critères d'acceptation\n- `docker compose up` démarre les 5 services\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/1/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/1/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:09:28Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22743669938",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/22",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/22/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/22/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/22/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/22",
+        "id": 6882162739,
+        "node_id": "I_kwDOV73hhM8AAAABmjV4Mw",
+        "number": 22,
+        "title": "Documenter la topologie dans le README (schéma ou tableau)",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-08T22:07:39Z",
+        "updated_at": "2026-12-08T22:08:35Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "Créée depuis #5 qui a été partiellement fermée par #17 ",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/22/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/22/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T22:07:40Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22741663431",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/19",
+        "id": 6881685092,
+        "node_id": "PR_kwDOV73hhM8AAAABVQv6sg",
+        "number": 19,
+        "title": "feat: create compose.yml with 5 services",
+        "user": {
+          "login": "Osiris-IA",
+          "id": 189561238,
+          "node_id": "U_kgDOC0x5lg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/189561238?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Osiris-IA",
+          "html_url": "https://github.com/Osiris-IA",
+          "followers_url": "https://api.github.com/users/Osiris-IA/followers",
+          "following_url": "https://api.github.com/users/Osiris-IA/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Osiris-IA/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Osiris-IA/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Osiris-IA/subscriptions",
+          "organizations_url": "https://api.github.com/users/Osiris-IA/orgs",
+          "repos_url": "https://api.github.com/users/Osiris-IA/repos",
+          "events_url": "https://api.github.com/users/Osiris-IA/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Osiris-IA/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+          {
+            "id": 13224880171,
+            "node_id": "LA_kwDOV73hhM8AAAADFEOoKw",
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ],
+        "state": "closed",
+        "locked": false,
+        "assignees": [
+          {
+            "login": "aaimeraud",
+            "id": 123872812,
+            "node_id": "U_kgDOB2ImLA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/aaimeraud",
+            "html_url": "https://github.com/aaimeraud",
+            "followers_url": "https://api.github.com/users/aaimeraud/followers",
+            "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+            "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+            "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+            "repos_url": "https://api.github.com/users/aaimeraud/repos",
+            "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-08T21:39:20Z",
+        "updated_at": "2026-12-08T22:24:17Z",
+        "closed_at": "2026-12-08T21:47:23Z",
+        "assignee": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/19",
+          "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/19",
+          "diff_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/19.diff",
+          "patch_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/19.patch",
+          "merged_at": null
+        },
+        "body": "Close #1 ",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532300984",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/19#issuecomment-7532300984",
+        "issue_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/19",
+        "id": 7532300984,
+        "node_id": "IC_kwDOV73hhM8AAAABwPXKuA",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-08T21:48:06Z",
+        "updated_at": "2026-12-08T22:11:12Z",
+        "body": "Cette PR a été fermée car c'est une duplication de https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17. ",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532300984/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T21:48:06Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22741590914",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "closed",
+      "number": 19,
+      "pull_request": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/19",
+        "id": 5721815730,
+        "number": 19,
+        "head": {
+          "ref": "feat/1-create-compose",
+          "sha": "eed0dac6bf96bfa7c208553491a064d9d9e5cc85",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "5ea24856a9296fd2bfb32ae5a7b8be28f94cb3da",
+          "repo": {
+            "id": 1472061828,
+            "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+            "name": "FINAL-DOCKER-TP"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T21:39:20Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "22741394462",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1472061828,
+      "name": "damaris-studio/FINAL-DOCKER-TP",
+      "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17",
+        "repository_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP",
+        "labels_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17/labels{/name}",
+        "comments_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17/comments",
+        "events_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17/events",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17",
+        "id": 6751355220,
+        "node_id": "PR_kwDOV73hhM8AAAABToDWgQ",
+        "number": 17,
+        "title": "feat(docker): création du docker-compose, Dockerfile et Nginx",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [
+          {
+            "login": "aaimeraud",
+            "id": 123872812,
+            "node_id": "U_kgDOB2ImLA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/aaimeraud",
+            "html_url": "https://github.com/aaimeraud",
+            "followers_url": "https://api.github.com/users/aaimeraud/followers",
+            "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+            "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+            "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+            "repos_url": "https://api.github.com/users/aaimeraud/repos",
+            "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ],
+        "milestone": null,
+        "comments": 3,
+        "created_at": "2026-12-02T18:00:51Z",
+        "updated_at": "2026-12-08T22:45:42Z",
+        "closed_at": "2026-12-08T22:09:27Z",
+        "assignee": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/pulls/17",
+          "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17",
+          "diff_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17.diff",
+          "patch_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17.patch",
+          "merged_at": "2026-12-08T22:09:26Z"
+        },
+        "body": "## Résumé\n\nConteneurise l'application Laravel : un `Dockerfile` PHP-FPM, un `docker-compose.yml` avec deux paires NGINX + Laravel qui partagent une base MySQL, et un seul modèle de configuration NGINX pour les deux serveurs.\n\n```mermaid\nflowchart LR\n    client([Navigateur])\n\n    client -->|:80| nginx1[nginx-1]\n    client -->|:90| nginx2[nginx-2]\n\n    nginx1 -->|front · FastCGI :9000| laravel1[\"laravel-1<br/>SERVER_LABEL = Serveur 1\"]\n    nginx2 -->|front · FastCGI :9000| laravel2[\"laravel-2<br/>SERVER_LABEL = Serveur 2\"]\n\n    laravel1 -->|back| db[(MySQL<br/>volume db-data)]\n    laravel2 -->|back| db\n```\n\nCloses #1 #14 #6 #5 #3 \n\n## Changements\n\n- `Dockerfile` : image `php:8.4-fpm` avec les extensions `pdo_mysql`, `zip` et `bcmath`, plus Node.js 24 et Composer 2.\n- `docker-compose.yml` : des blocs YAML réutilisables (`x-nginx`, `x-php`) évitent de répéter la configuration des services en double.\n- Réseaux séparés : NGINX et Laravel communiquent sur `front`. La base est seule sur `back` avec les conteneurs Laravel, car NGINX n'a pas besoin d'y accéder.\n- `default.conf.template` : un seul modèle NGINX. La variable `PHP_UPSTREAM` y choisit le conteneur Laravel visé, au lieu de garder deux fichiers de configuration presque identiques.\n- ~`config/app.php` : nouvelle clé `server_label`, lue depuis `SERVER_LABEL` (valeur par défaut « Serveur Inconnu »), pour https://github.com/damaris-studio/FINAL-DOCKER-TP/issues/15.~",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532238887",
+        "html_url": "https://github.com/damaris-studio/FINAL-DOCKER-TP/pull/17#issuecomment-7532238887",
+        "issue_url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/17",
+        "id": 7532238887,
+        "node_id": "IC_kwDOV73hhM8AAAABwPTYJw",
+        "user": {
+          "login": "aaimeraud",
+          "id": 123872812,
+          "node_id": "U_kgDOB2ImLA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123872812?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aaimeraud",
+          "html_url": "https://github.com/aaimeraud",
+          "followers_url": "https://api.github.com/users/aaimeraud/followers",
+          "following_url": "https://api.github.com/users/aaimeraud/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aaimeraud/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aaimeraud/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aaimeraud/subscriptions",
+          "organizations_url": "https://api.github.com/users/aaimeraud/orgs",
+          "repos_url": "https://api.github.com/users/aaimeraud/repos",
+          "events_url": "https://api.github.com/users/aaimeraud/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aaimeraud/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-08T21:45:34Z",
+        "updated_at": "2026-12-08T21:58:03Z",
+        "body": "> [...] je sais que ça reviens au même mais vu qu'Aloïs n'a pas préciser de modifier d'autre fichier et qu'il dis nous fournir \"Le fichier de configuration du serveur applicatif\".\r\n\r\nOk, J'ai supprimé cette modification de `config/app.php` de la PR elle peut être fusionnée après review",
+        "reactions": {
+          "url": "https://api.github.com/repos/damaris-studio/FINAL-DOCKER-TP/issues/comments/7532238887/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T21:45:34Z",
+    "org": {
+      "id": 353376033,
+      "login": "damaris-studio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/damaris-studio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353376033?"
+    }
+  },
+  {
+    "id": "29478015265",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1483194286,
+      "name": "aaimeraud/vex",
+      "url": "https://api.github.com/repos/aaimeraud/vex"
+    },
+    "payload": {
+      "repository_id": 1483194286,
+      "push_id": 53567236574,
+      "ref": "refs/heads/main",
+      "head": "b85a413f05dde20a93119eb33811dba7eff0dfc4",
+      "before": "95914234742a2dd635d9bd17eb20932fb999fe58"
+    },
+    "public": true,
+    "created_at": "2026-12-07T16:07:26Z"
+  },
+  {
+    "id": "29468559918",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1483194286,
+      "name": "aaimeraud/vex",
+      "url": "https://api.github.com/repos/aaimeraud/vex"
+    },
+    "payload": {
+      "ref": "aaimebot/docs-deploy-remote",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/aaimebot/docs-deploy-remote",
+      "master_branch": "main",
+      "description": null,
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-07T12:00:17Z"
+  },
+  {
+    "id": "29457525117",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123872812,
+      "login": "aaimeraud",
+      "display_login": "aaimeraud",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/aaimeraud",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123872812?"
+    },
+    "repo": {
+      "id": 1483194286,
+      "name": "aaimeraud/vex",
+      "url": "https://api.github.com/repos/aaimeraud/vex"
+    },
+    "payload": {
+      "repository_id": 1483194286,
+      "push_id": 53525984238,
+      "ref": "refs/heads/main",
+      "head": "95914234742a2dd635d9bd17eb20932fb999fe58",
+      "before": "17913b6112aaa86893d76fed49b9fd388f2e1f39"
+    },
+    "public": true,
+    "created_at": "2026-12-07T11:03:33Z"
+  }
+]
