@@ -4,6 +4,8 @@ import (
 	"fmt"
 	"os"
 	"strings"
+
+	"github.com/aaimeraud/gua/internal/github"
 )
 
 func main() {
@@ -12,12 +14,18 @@ func main() {
 		os.Exit(1)
 	}
 
-	username := strings.ReplaceAll(os.Args[1], " ", "")
+	username := strings.TrimSpace(os.Args[1])
 
 	if username == "" {
-		fmt.Fprintln(os.Stderr, "A username can't be an empty string")
+		fmt.Fprintln(os.Stderr, "username must not be empty")
 		os.Exit(1)
 	}
 
-	fmt.Fprintln(os.Stdout, username)
+	events, err := github.NewClient().FetchEvents(username)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "error:", err)
+		os.Exit(1)
+	}
+
+	fmt.Println(len(events))
 }
